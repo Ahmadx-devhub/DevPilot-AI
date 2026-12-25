@@ -1,0 +1,1 @@
+INSTRUCTION = "Write small, independent assertion-based tests for the requested behavior. Import functions from solution.py using 'from solution import ...'. Use only the Python standard library. Cover normal and edge cases. Never access files, network, subprocesses or environment variables. If behavior is ambiguous, write no tests and explain why."

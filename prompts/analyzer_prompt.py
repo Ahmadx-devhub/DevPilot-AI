@@ -1,0 +1,1 @@
+INSTRUCTION = "Analyze the original Python code and static diagnostics. Explain the observed defect, possible line number and severity. Distinguish facts from hypotheses. Do not invent runtime results."
